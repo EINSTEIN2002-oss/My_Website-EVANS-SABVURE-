@@ -46,6 +46,12 @@
   td { padding: 6px 0; vertical-align: top; }
   td.when { width: 150px; color: #555; padding-right: 16px; }
 
+  .highlights { font-size: 15.5px; background: #f6f4ee; border-left: 3px solid #b08a2e; padding: 10px 14px; }
+  .awards-photos { display: flex; gap: 20px; margin-bottom: 22px; }
+  .awards-photos figure { margin: 0; flex: 1; }
+  .awards-photos img { width: 100%; height: 380px; object-fit: contain; background: #f4f2ee; border: 1px solid #ddd; }
+  .awards-photos figcaption { font-size: 14px; color: #555; margin-top: 6px; }
+  .sub-h { font-size: 16px; color: #555; font-weight: normal; margin: 18px 0 4px; }
   footer { margin-top: 56px; font-size: 14px; color: #777; }
 
   @media (max-width: 640px) {
@@ -55,6 +61,8 @@
     .proj { flex-direction: column; gap: 10px; }
     .proj img, .proj video { width: 100%; height: 200px; }
     td.when { width: 100px; }
+    .awards-photos { flex-direction: column; }
+    .awards-photos img { height: auto; }
   }
 </style>
 </head>
@@ -67,6 +75,7 @@
     <div class="role">UAV Manufacturing and Design Engineer, Drone Solutions Zimbabwe</div>
     <p>I graduated in 2026 with a First Class BSc (Hons) in Aeronautical Engineering (Avionics) from the University of Zimbabwe, where I was the best student in the programme. I now design and build drones at Drone Solutions Zimbabwe.</p>
     <p>I am applying for an MSc (Eng) in Electrical Engineering and am looking for a research project in autonomous robotics, particularly aerial robotics, or in the sensing behind it: <a href="#radar">radar and RF</a>, <a href="#dsp">signal processing and embedded systems</a>, <a href="#perception">perception</a> and <a href="#secure">secure, connected autonomy</a>. The areas are described below, along with the work I have done in each.</p>
+    <p class="highlights"><b>First Class Honours</b> &middot; <b>University of Zimbabwe Book Prize</b> &middot; <b>Best Student in Aeronautical Engineering</b> (Engineer Mundenda Prize and ZETDC Award) &middot; <a href="#honours">all awards</a></p>
     <div class="contact">
       <a href="mailto:sabvureevans@gmail.com">sabvureevans@gmail.com</a> &middot;
       <a href="Evans_Sabvure_CV_Electrical_Engineering.pdf">CV (PDF)</a> &middot;
@@ -83,7 +92,7 @@
 
 <div class="track" id="aerial">
   <h3>Aerial robotics and UAV systems</h3>
-  <p>Autonomous navigation, flight control and mission autonomy for fixed-wing, VTOL and multirotor drones. This is where most of my experience is: six systems built and flown, and my current job designing UAVs.</p>
+  <p>Autonomous navigation, flight control and mission autonomy for fixed-wing, VTOL and multirotor drones. This is where most of my experience is: four drones of my own built and flown, and my current job designing UAVs.</p>
 </div>
 
 <div class="track" id="radar">
@@ -115,6 +124,30 @@
   <h3>Secure and connected autonomous systems</h3>
   <p>Keeping robots safe when their signals are attacked or lost: GNSS spoofing and jamming detection, secure command links, and teleoperation over unreliable networks, with the robot taking over more of the task when the link degrades. My current direction is resilient UAV navigation and embedded software under GNSS spoofing, jamming and RF interference.</p>
 </div>
+
+<h2 id="honours">Honours and awards</h2>
+
+<div class="awards-photos">
+  <figure><img src="images/mundenda_shield.jpg" alt="Engineer Mundenda Prize floating shield, Best Student in Aeronautical Engineering, engraved Evans Sabvure 2026"><figcaption>Engineer Mundenda Prize floating shield, with my name added for 2026</figcaption></figure>
+  <figure><img src="images/mundenda_award.jpg" alt="Engineer Mundenda Award plaque, University of Zimbabwe 2026 graduation, Best Student in Aeronautical Engineering, Evans Sabvure"><figcaption>Engineer Mundenda Award plaque, UZ 2026 graduation</figcaption></figure>
+</div>
+
+<h3 class="sub-h">Academic</h3>
+<table>
+  <tr><td class="when">2026</td><td><b>First Class Honours</b>, BSc (Hons) Aeronautical Engineering (Avionics), University of Zimbabwe</td></tr>
+  <tr><td class="when">2026</td><td><b>University of Zimbabwe Book Prize</b></td></tr>
+  <tr><td class="when">2026</td><td><b>Engineer Mundenda Prize</b>, Best Student in Aeronautical Engineering, Faculty of Engineering and the Built Environment</td></tr>
+  <tr><td class="when">2026</td><td><b>ZETDC Award</b>, Best Student in Aeronautical Engineering</td></tr>
+  <tr><td class="when">2026</td><td><b>Silver Award</b>, UZ Annual Student Paperette Competition</td></tr>
+</table>
+
+<h3 class="sub-h">Robotics and innovation</h3>
+<table>
+  <tr><td class="when">Jun 2025</td><td><b>CABS Award for Best Innovator of the Year</b>, Central Africa Building Society</td></tr>
+  <tr><td class="when">Jun 2025</td><td><b>Overall Second Best Innovator of the Year</b>, UZ Research and Innovation Week</td></tr>
+  <tr><td class="when">May 2024</td><td><b>Bronze Medal</b>, IEEE ICRA Bots &amp; Bento Competition, Japan</td></tr>
+  <tr><td class="when">Jul 2023</td><td><b>Silver Medal</b>, Pan African Robotics Competition, Engineers League, Senegal</td></tr>
+</table>
 
 <h2>Projects</h2>
 
@@ -190,17 +223,6 @@
   <tr><td class="when">2022 to 2026</td><td><b>BSc (Hons) Aeronautical Engineering (Avionics)</b>, University of Zimbabwe. First Class.<br>Final year project: Edge Machine Learning Based Vandalism Detection System for a Transformer Safeguarding VTOL Fixed Wing Drone.</td></tr>
   <tr><td class="when">2026</td><td><b>Remote Pilot Licence (RPL)</b>, Civil Aviation Authority of Zimbabwe. Multirotor, VLOS. Theory training with Drone University, scoring 100%.</td></tr>
   <tr><td class="when">2026</td><td><b>Remotely Piloted Aircraft Maintenance Technician (RMT) Licence</b>, Civil Aviation Authority of Zimbabwe. Aeroplane, multirotor and hybrid aircraft, up to Class 5.</td></tr>
-</table>
-
-<h2>Honours</h2>
-<table>
-  <tr><td class="when">2026</td><td>Engineer Mundenda Prize, Best Student in Aeronautical Engineering</td></tr>
-  <tr><td class="when">2026</td><td>ZETDC Award, Best Student in Aeronautical Engineering</td></tr>
-  <tr><td class="when">2026</td><td>University of Zimbabwe Book Prize</td></tr>
-  <tr><td class="when">2026</td><td>UZ Annual Student Paperette Competition, Silver Award</td></tr>
-  <tr><td class="when">2025</td><td>CABS Award for Best Innovator of the Year; Overall Second Best Innovator, UZ Research and Innovation Week</td></tr>
-  <tr><td class="when">2024</td><td>Bronze Medal, IEEE ICRA Bots &amp; Bento Competition</td></tr>
-  <tr><td class="when">2023</td><td>Silver Medal, Pan African Robotics Competition, Engineers League</td></tr>
 </table>
 
 <h2>Skills</h2>
